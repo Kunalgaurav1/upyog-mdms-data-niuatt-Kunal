@@ -40106,6 +40106,36 @@
       "actionid": 4851,
       "actioncode": "",
       "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "EST_CEMP",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "ESTATE_CEMP",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "ESTATE_ADMIN",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }
