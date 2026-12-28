@@ -31890,6 +31890,17 @@
     },
     {
       "id": 4852,
+      "name": "Detail Search Chb",
+      "url": "/chb-services/booking/v1/_detailsearch",
+      "displayName": "Detail Search Community Hall",
+      "orderNumber": 6,
+      "enabled": false,
+      "serviceCode": "chb-services",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4853,
       "name": "Detail Search Estate Allotment",
       "url": "/estate-management/estate/allotment/v1/_detailsearch",
       "displayName": "Detail Search Estate Allotment",

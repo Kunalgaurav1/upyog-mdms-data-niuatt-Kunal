@@ -40114,26 +40114,50 @@
       "tenantId": "pg"
     },
     {
-      "rolecode": "EST_CEMP",
+      "rolecode": "CHB_CEMP",
       "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CHB_VERIFIER",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CHB_APPROVER",
+      "actionid": 4852,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4853,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "EST_CEMP",
+      "actionid": 4853,
       "actioncode": "",
       "tenantId": "pg"
     },
     {
       "rolecode": "ESTATE_CEMP",
-      "actionid": 4852,
+      "actionid": 4853,
       "actioncode": "",
       "tenantId": "pg"
     },
     {
       "rolecode": "ESTATE_ADMIN",
-      "actionid": 4852,
+      "actionid": 4853,
       "actioncode": "",
       "tenantId": "pg"
     },
     {
       "rolecode": "SUPERUSER",
-      "actionid": 4852,
+      "actionid": 4853,
       "actioncode": "",
       "tenantId": "pg"
     }
