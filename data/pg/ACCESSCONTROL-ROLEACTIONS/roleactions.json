@@ -40144,18 +40144,6 @@
       "tenantId": "pg"
     },
     {
-      "rolecode": "ESTATE_CEMP",
-      "actionid": 4853,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
-      "rolecode": "ESTATE_ADMIN",
-      "actionid": 4853,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
       "rolecode": "SUPERUSER",
       "actionid": 4853,
       "actioncode": "",
