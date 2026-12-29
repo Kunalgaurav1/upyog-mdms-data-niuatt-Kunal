@@ -31909,6 +31909,17 @@
       "serviceCode": "chb-services",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4853,
+      "name": "Detail Search Estate Allotment",
+      "url": "/estate-management/estate/allotment/v1/_detailsearch",
+      "displayName": "Detail Search Estate Allotment",
+      "orderNumber": 5,
+      "enabled": false,
+      "serviceCode": "estate-management",
+      "code": "null",
+      "path": ""
     }
   ]
 }

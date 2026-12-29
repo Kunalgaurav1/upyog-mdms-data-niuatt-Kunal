@@ -40154,6 +40154,24 @@
       "actionid": 4852,
       "actioncode": "",
       "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4853,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "EST_CEMP",
+      "actionid": 4853,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "SUPERUSER",
+      "actionid": 4853,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }
