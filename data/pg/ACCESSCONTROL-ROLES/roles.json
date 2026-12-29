@@ -1206,6 +1206,11 @@
       "code": "FAMILY_REPORT_VIEWER",
       "name": "Family Report Viewer",
       "description": "User that can view Family reports"
+    },
+    {
+      "code": "THEME_ADMIN",
+      "name": "Theme Admin",
+      "description": "User that can browse approved themes for theme selection"
     }
   ]
 }
